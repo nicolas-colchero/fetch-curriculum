@@ -1,0 +1,8 @@
+{
+  "stages": [
+    {"mode": "grasped", "max_distance": 0.17490879762404532},
+    {"mode": "distance", "max_distance": 0.17490879762404532},
+    {"mode": "distance", "max_distance": 0.27596796703050835},
+    {"mode": "distance", "max_distance": null}
+  ]
+}

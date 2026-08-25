@@ -1,0 +1,14 @@
+{
+  "condition": "baseline",
+  "seed": 0,
+  "total_timesteps": 300000,
+  "eval_freq": 5000,
+  "n_eval_episodes": 20,
+  "success_window_size": 100,
+  "success_threshold": 0.7,
+  "min_episodes_before_advance": 100,
+  "stage_thresholds_path": "stage_thresholds.json",
+  "log_root": "./logs",
+  "model_root": "./models",
+  "run_name": "baseline/seed_0"
+}
